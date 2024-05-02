@@ -1,1 +1,1 @@
-Welcome to the moments wiki!
+请点击右侧使用方法查看
